@@ -5,23 +5,28 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Reset Password - Green University</title>
     <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="icon" type="image/svg+xml" href="{{ asset('images/icon.svg') }}">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <style>
-        body { style:"display: flex;" font-family: 'Plus Jakarta Sans', sans-serif; }
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
         .dot-pattern {
             background-image: radial-gradient(rgba(255, 255, 255, 0.22) 1.5px, transparent 1.5px);
             background-size: 20px 20px;
         }
     </style>
 </head>
-<body class="min-h-screen min-h-[100dvh] bg-[#1b804e] relative">
+<body class="min-h-screen min-h-[100dvh] bg-[#1b804e] relative flex items-center justify-center p-4 sm:p-6 overflow-x-hidden">
 
+    <!-- خلفية النقط -->
     <div class="absolute top-12 left-12 w-48 h-48 dot-pattern pointer-events-none opacity-70 hidden md:block"></div>
     <div class="absolute -bottom-10 -right-10 w-64 h-64 dot-pattern pointer-events-none opacity-50 hidden md:block"></div>
 
-    <div class="w-full max-w-md my-auto relative z-10">
+    <!-- المحتوى متوسّط في نص الشاشة -->
+    <div class="w-full max-w-md relative z-10">
         <div class="flex justify-center mb-6">
             <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-semibold tracking-wider text-white uppercase bg-white/10 backdrop-blur-md border border-white/20 shadow-sm">
                 SET NEW CREDENTIALS
@@ -33,7 +38,7 @@
             <p class="text-white/80 text-sm mt-2 font-medium">Create a new secure password for your account</p>
         </div>
 
-        <div style=" justify-content:center" ; class="bg-white rounded-3xl p-8 shadow-2xl shadow-emerald-950/20">
+        <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-2xl shadow-emerald-950/20">
             <form action="{{ route('reset_pass') }}" method="POST" class="space-y-4">
                 @csrf
                 <input type="hidden" name="token" value="{{ $token ?? request()->route('token') }}">
@@ -57,5 +62,6 @@
             </form>
         </div>
     </div>
+
 </body>
 </html>

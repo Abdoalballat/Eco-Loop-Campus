@@ -14,7 +14,7 @@ return new class extends Migration
         Schema::create('catalog', function (Blueprint $table) {
             $table->id();
             $table->string('type')->unique();
-            $table->integer('points');
+            $table->decimal('points',8,2);
             $table->decimal('total_weight',12,3)->default(0);
             $table->timestamps();
         });

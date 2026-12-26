@@ -49,7 +49,7 @@ class DatabaseSeeder extends Seeder
                 'id' => '1',
                 'type' => 'metal',
                 'points' => '2',
-                'total_weight' => '50.000',
+                'total_weight' => '0.000',
             ],
             [
                 'id' => '2',
@@ -59,7 +59,7 @@ class DatabaseSeeder extends Seeder
             ],
             [
                 'id' => '3',
-                'type' => 'new type',
+                'type' => 'other types',
                 'points' => '5',
                 'total_weight' => '0.000',
             ],
@@ -73,13 +73,13 @@ class DatabaseSeeder extends Seeder
                     'fill_level' => '50',
                     'status' => 'active',
                     'serial_number' => '5e-6f-4d-8a',
-                    'location_name' => 'behind cs',
+                    'location_name' => 'behind computer science collage',
                 ],
                 [
                     'id' => '2',
                     'latitude' => '31.44062400',
                     'longitude' => '31.49428800',
-                    'fill_level' => '0',
+                    'fill_level' => '100',
                     'status' => 'active',
                     'serial_number' => 'c5-a4-x9-b80',
                     'location_name' => 'قدام كلية حقوق',

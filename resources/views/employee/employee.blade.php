@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Employee Operations - Smart Waste Hub</title>
-    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.tailwindcss.com"></script> <link rel="icon" type="image/svg+xml" href="{{ asset('images/icon.svg') }}">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com">
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -35,17 +35,25 @@
     <!-- Floating Top Navigation Bar (Employee Portal) -->
     <header class="pt-4 sm:pt-6 px-3 sm:px-8 max-w-7xl mx-auto">
         <nav class="bg-white rounded-3xl sm:rounded-full px-4 sm:px-6 py-2.5 sm:py-3 shadow-lg shadow-gray-200/50 flex items-center justify-between gap-2 border border-gray-100">
-            <div class="flex items-center gap-2 sm:gap-3 min-w-0">
-                <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-[#1b804e] flex items-center justify-center text-white font-bold shrink-0">
-                    <svg class="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/>
-                    </svg>
-                </div>
-                <div class="min-w-0">
-                    <span class="font-extrabold text-sm sm:text-lg tracking-tight text-gray-900 block leading-tight truncate">Eco Loop Campus</span>
-                    <span class="text-[9px] sm:text-[10px] font-bold text-gray-400 uppercase tracking-widest">Field Personnel</span>
-                </div>
-            </div>
+            <div class="flex items-center gap-[0.2rem] min-w-0">
+    {{-- الأيقونة من ملف public/images/icon.svg باللون الأخضر --}}
+<div class="w-12 h-12 sm:w-14 sm:h-14 shrink-0 flex items-center justify-center">
+        <img src="{{ asset('images/icon.svg') }}" alt="EcoLoop Campus Logo" class="w-full h-full object-contain">
+    </div>
+
+    {{-- الخط الفاصل --}}
+    <div class="h-8 sm:h-8 w-[1.5px] bg-[#1b804e] shrink-0"></div>
+
+    {{-- النص --}}
+    <div class="flex flex-col leading-tight min-w-0">
+        <span class="font-extrabold text-base sm:text-xl tracking-tight text-gray-900 truncate">
+            EcoLoop Campus
+        </span>
+        <span class="text-[10px] sm:text-xs font-medium tracking text-gray-500 uppercase truncate">
+            Eymployee Portal
+        </span>
+    </div>
+</div>
 
             <!-- Employee Assigned Zone Tag -->
             <div class="hidden sm:flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-50 border border-emerald-100 text-xs font-bold text-[#1b804e] shrink-0">
