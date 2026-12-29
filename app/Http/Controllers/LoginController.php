@@ -17,7 +17,7 @@ class LoginController extends Controller
 
     public function employee(Request $request)
     {
-        $query = login::where('role', 'employee')->latest();
+        $query = login::where('role', 'employee','admin')->latest();
 
         if ($request->filled('search')) {
             $search = $request->search;

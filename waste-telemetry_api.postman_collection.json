@@ -1,0 +1,71 @@
+{
+  "info": {
+    "_postman_id": "1dab1ca9-629a-4eda-b699-c27d573faafa",
+    "name": "waste-telemetry_api",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "59063856"
+  },
+  "item": [
+    {
+      "name": "waste-telemetry_api",
+      "request": {
+        "auth": {
+          "type": "inherit"
+        },
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "https://eco-loop-campus.vercel.app/api/waste-telemetry?serial_number=c5-a4-x9-b80&university_id=123456&material_type=metal&fill_level=100&weight=20",
+          "protocol": "https",
+          "host": [
+            "eco-loop-campus",
+            "vercel",
+            "app"
+          ],
+          "path": [
+            "api",
+            "waste-telemetry"
+          ],
+          "query": [
+            {
+              "key": "serial_number",
+              "value": "c5-a4-x9-b80",
+              "type": "text",
+              "id": 0,
+              "sortOrder": 0
+            },
+            {
+              "key": "university_id",
+              "value": "123456",
+              "type": "text",
+              "id": 1,
+              "sortOrder": 1
+            },
+            {
+              "key": "material_type",
+              "value": "metal",
+              "type": "text",
+              "id": 2,
+              "sortOrder": 2
+            },
+            {
+              "key": "fill_level",
+              "value": "100",
+              "type": "text",
+              "id": 3,
+              "sortOrder": 3
+            },
+            {
+              "key": "weight",
+              "value": "20",
+              "type": "text",
+              "id": 4,
+              "sortOrder": 4
+            }
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

@@ -12,7 +12,6 @@ public function index()
     {
         $user = Auth::user();
 
-        // جلب الحاويات (إذا أردت تصفيتها حسب زون الموظف يمكنك إضافة: ->where('location_name', 'like', "%{$user->zone}%"))
         $containers = containers::orderByDesc('fill_level')->get();
 
         return view('employee.employee', compact('containers'));

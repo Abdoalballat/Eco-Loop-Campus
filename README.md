@@ -191,7 +191,7 @@ payload = {
     "bin_id": "BIN-01",
     "weight": 2.45,
     "fill_level": 75,
-    "waste_type": "plastic",
+    "waste_type": "metal",
 }
 
 response = requests.post(
