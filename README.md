@@ -1,4 +1,4 @@
-# ♻ Eco Loop Campus
+# ♻️ Eco Loop Campus
 
 Backend and IoT telemetry platform that connects smart waste bins across a university campus to a central system, rewards students for recycling, and helps facility teams manage waste collection.
 
@@ -14,11 +14,13 @@ Backend and IoT telemetry platform that connects smart waste bins across a unive
 ## Table of Contents
 
 - [Features](#features)
+- [Try the Demo](#try-the-demo)
 - [Tech Stack](#tech-stack)
 - [Architecture](#architecture)
 - [Getting Started](#getting-started)
 - [Deploying to Vercel](#deploying-to-vercel)
 - [API Reference](#api-reference)
+- [Testing with Postman](#testing-with-postman)
 - [IoT Integration](#iot-integration)
 - [Security](#security)
 
@@ -35,6 +37,35 @@ Backend and IoT telemetry platform that connects smart waste bins across a unive
 - Monitor fill levels by zone.
 - Track collected weights and audit logs to plan emptying routes.
 - Manage staff and supervisor accounts.
+
+## Try the Demo
+
+You can explore the live site at https://eco-loop-campus.vercel.app in three roles.
+
+### 1. As an admin
+
+Log in with the demo admin account:
+
+| Field | Value |
+|---|---|
+| Email | `admin_test@gmail.com` |
+| Password | `admin_test` |
+
+> ⚠️ This is a public demo account for testing only. Do not use these credentials in a real deployment.
+
+### 2. As a staff member
+
+1. Log in as the admin (above).
+2. Open the users section and add a new staff member or zone supervisor.
+3. Log out and log in with the new account to see the dashboard from the staff point of view.
+
+### 3. As a student
+
+Log in with a student account to see the student side of the platform and the points earned from deposits.
+
+### 4. Simulate a bin deposit
+
+Send a telemetry request as a smart bin would. See [Testing with Postman](#testing-with-postman) for a ready-made request.
 
 ## Tech Stack
 
@@ -179,6 +210,19 @@ curl -X POST https://eco-loop-campus.vercel.app/api/waste-telemetry \
   "message": "Telemetry data received successfully"
 }
 ```
+
+## Testing with Postman
+
+A Postman collection with the bin telemetry request is included in this repository:
+
+```
+Eco-Loop-Campus.postman_collection.json
+```
+
+1. Open Postman and click **Import**.
+2. Select the collection file above.
+3. Open the **waste-telemetry** request, adjust the JSON body if you like (`bin_id`, `weight`, `fill_level`, `waste_type`), and click **Send**.
+4. A `200 OK` response means the deposit was received. Then check the dashboard to see the effect.
 
 ## IoT Integration
 

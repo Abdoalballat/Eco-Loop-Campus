@@ -18,11 +18,11 @@ class Newseeder extends Seeder
     {
         login::create([
                     'id' => (string) \Illuminate\Support\Str::orderedUuid(),
-                'name' => 'adel_student',
-                'email' => 'adel_student@gmail.com',
+                'name' => 'admin_test',
+                'email' => 'admin_test@gmail.com',
                 'university_id'=>'000000',
-                'password' => Hash::make('adel_student@gmail.com'),
-                'role' => 'student',
+                'password' => Hash::make('admin_test'),
+                'role' => 'admin',
                 ]);
     }
 }
